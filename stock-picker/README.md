@@ -2,7 +2,6 @@
 
 A [CrewAI](https://crewai.com) hierarchical crew that finds trending companies in a sector, researches them, picks the best investment, and optionally sends a push notification.
 
-Copied from `3_crew/stock_picker` for standalone use under `crewai_agents/stock-picker`.
 
 ## What it does
 
